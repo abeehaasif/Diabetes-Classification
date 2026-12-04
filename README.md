@@ -12,9 +12,9 @@
 
 ## Project Files
 
-- **`screenshots/`** – Evidence of dataset inspection, preprocessing, model training and DVC versioning.
-- **`final_model_comparison.txt`** – Detailed model evaluation results.
-- **`src/`** – Python scripts for data preprocessing and model training.
+- [**screenshots/**](screenshots/) – Evidence of dataset inspection, preprocessing, model training and DVC versioning.
+- [**final_model_comparison.txt**](final_model_comparison.txt) – Detailed model evaluation results.
+- [**src/**](src/) – Python scripts for data preprocessing and model training.
 
 ---
 
