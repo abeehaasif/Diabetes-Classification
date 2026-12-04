@@ -6,3 +6,5 @@ __pycache__/
 synthetic_diabetes.csv
 .dvc/tmp/
 data/processed/
+models/
+results/
